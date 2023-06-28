@@ -1,0 +1,1 @@
+**Documentation :** http://doc.triade-educ.org/ - **Discord :** https://triade-educ.org/accueil/discord.php
