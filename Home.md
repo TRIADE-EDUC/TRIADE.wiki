@@ -4,6 +4,6 @@ Etant donné qu'une documentation existe [déjà](http://doc.triade-educ.org/), 
 
 **Documentation :** http://doc.triade-educ.org/
 
-**Serveur Discord :** https://triade-educ.org/accueil/image/discord-icon.png
+**Serveur Discord :** https://triade-educ.org/accueil/discord.php
 
 **Chaîne YouTube :** https://www.youtube.com/@TRIADE-YOUTUBE
